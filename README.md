@@ -1,3 +1,4 @@
+https://doi.org/10.5281/zenodo.17513545
 # PINNICLE: Physics-Informed Neural Networks for Ice and CLimatE
 
 [![Python](https://img.shields.io/badge/python-3.9+-blue.svg)](https://pypi.org/project/PINNICLE/)
